@@ -1,0 +1,65 @@
+.custom-footer {
+  background: #a21717;
+  color: #fff;
+  padding: 3rem 0 2rem;
+  width: 100%;
+}
+
+.custom-footer h5.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.custom-footer h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+  position: relative;
+}
+
+.custom-footer h6::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: #ffd700;
+  margin-top: 6px;
+}
+
+.custom-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.custom-footer ul li {
+  margin: 8px 0;
+}
+
+.custom-footer ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.custom-footer ul li a:hover {
+  color: #ffd700;
+}
+
+.custom-footer .social-links a {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-right: 15px;
+  transition: all 0.3s;
+}
+
+.custom-footer .social-links a:hover {
+  color: #ffd700;
+  transform: translateY(-2px);
+}
+
+.custom-footer .copyright {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}

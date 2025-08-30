@@ -1,0 +1,50 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+    background-color: #a21717 !important;
+  z-index: 1000;
+  padding: 1rem 2rem;
+}
+
+.navbar-nav-centered {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  margin-left: 2rem;
+    color: #ffffff;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  margin: 0 1rem;
+  font-size: 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+  color: #faff5b;
+}
+
+.underline {
+  position: absolute;
+  height: 2px;
+  background-color: #faff5b;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  transition: width 0.3s;
+}
+
+.body-content {
+  margin-top: 100px;
+  padding: 2rem;
+}
